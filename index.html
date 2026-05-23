@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noctics Studio — AI Websites & Chatbots for Serious Businesses</title>
+<meta name="description" content="Noctics Studio builds premium AI-powered websites and 24/7 chatbots for serious businesses across India and globally. Live in 5 days. $1,000 one-time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --night:#04040e;
+  --navy:#08081c;
+  --navy2:#0d0d24;
+  --gold:#c9a55c;
+  --gold2:#e3c07e;
+  --gold-dim:rgba(201,165,92,0.09);
+  --gold-border:rgba(201,165,92,0.2);
+  --white:#efede6;
+  --white2:rgba(239,237,230,0.66);
+  --white3:rgba(239,237,230,0.30);
+  --white4:rgba(239,237,230,0.055);
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--white);font-family:'Syne',sans-serif;line-height:1.6;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 2rem;border-bottom:1px solid rgba(201,165,92,0.07);background:rgba(4,4,14,0.95);backdrop-filter:blur(18px)}
+.nav-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:300;color:var(--white);text-decoration:none;letter-spacing:.07em}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:2.5rem}
+.nav-links a{font-size:11px;font-weight:500;color:var(--white3);text-decoration:none;letter-spacing:.12em;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{padding:8px 20px;border:1px solid var(--gold-border);border-radius:6px;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-decoration:none;transition:all .2s}
+.nav-cta:hover{background:var(--gold-dim);border-color:var(--gold)}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:8rem 2rem 5rem;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 68% 52% at 50% 36%,rgba(8,8,28,0.96) 0%,var(--night) 70%);z-index:0}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,165,92,0.022) 1px,transparent 1px),linear-gradient(90deg,rgba(201,165,92,0.022) 1px,transparent 1px);background-size:70px 70px;z-index:0}
+.hero-glow{position:absolute;top:16%;left:50%;transform:translateX(-50%);width:660px;height:440px;background:radial-gradient(ellipse,rgba(201,165,92,0.045) 0%,transparent 66%);z-index:0;pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:840px}
+.hero-tag{display:inline-flex;align-items:center;gap:9px;font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-border);padding:7px 18px;border-radius:20px;margin-bottom:2rem;background:var(--gold-dim)}
+.hero-tag::before{content:'';width:5px;height:5px;background:var(--gold);border-radius:50%;animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.7rem,6.2vw,5.6rem);font-weight:300;line-height:1.07;letter-spacing:-.01em;margin-bottom:1.5rem;color:var(--white)}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:1rem;color:var(--white2);max-width:520px;margin:0 auto 2.75rem;line-height:1.8}
+.hero-actions{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap}
+.btn-gold{padding:13px 32px;background:var(--gold);color:var(--night);border-radius:7px;font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;transition:all .25s}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-outline{padding:13px 32px;border:1px solid var(--gold-border);border-radius:7px;font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--white2);text-decoration:none;transition:all .25s}
+.btn-outline:hover{border-color:var(--gold);color:var(--white);background:var(--gold-dim)}
+.hero-proof{margin-top:3.75rem;display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap;padding-top:2.5rem;border-top:1px solid rgba(201,165,92,0.07)}
+.proof-item{text-align:center}
+.proof-num{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:300;color:var(--gold);line-height:1}
+.proof-label{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--white3);margin-top:5px}
+
+/* ── SHARED ── */
+section{padding:5.5rem 2rem}
+.container{max-width:1140px;margin:0 auto}
+.section-tag{font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.85rem}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.85rem,3.6vw,3rem);font-weight:300;line-height:1.15;color:var(--white);margin-bottom:.9rem}
+.section-title em{font-style:italic;color:var(--gold)}
+.section-sub{font-size:13px;color:var(--white2);max-width:500px;line-height:1.8}
+
+/* ── PROBLEM ── */
+.problem{background:var(--navy)}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.75rem}
+.problem-card{background:var(--white4);border:1px solid rgba(239,237,230,0.045);border-radius:var(--radius);padding:1.85rem;transition:all .3s}
+.problem-card:hover{border-color:var(--gold-border);background:var(--gold-dim)}
+.problem-num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:300;color:rgba(201,165,92,0.15);line-height:1;margin-bottom:.8rem}
+.problem-card h3{font-size:13px;font-weight:600;margin-bottom:.45rem;color:var(--white)}
+.problem-card p{font-size:12px;color:var(--white3);line-height:1.74}
+
+/* ── SERVICES ── */
+.services{background:var(--night)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3.25rem}
+.svc{border:1px solid rgba(201,165,92,0.09);border-radius:var(--radius);padding:1.8rem;background:var(--navy2);transition:all .3s;position:relative;overflow:hidden}
+.svc::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:0;transition:opacity .3s}
+.svc:hover{border-color:var(--gold-border);transform:translateY(-3px)}
+.svc:hover::before{opacity:1}
+.svc-icon{width:36px;height:36px;border:1px solid var(--gold-border);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:1.3rem;color:var(--gold);font-size:15px}
+.svc h3{font-size:13px;font-weight:600;margin-bottom:.45rem;color:var(--white)}
+.svc p{font-size:11px;color:var(--white3);line-height:1.74}
+.svc-tag{display:inline-block;margin-top:1rem;font-size:9px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-border);padding:3px 9px;border-radius:4px;background:var(--gold-dim)}
+
+/* ── PROCESS ── */
+.process{background:var(--navy)}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:3.25rem;position:relative}
+.process-steps::before{content:'';position:absolute;top:26px;left:12.5%;right:12.5%;height:1px;background:linear-gradient(90deg,transparent,var(--gold-border),var(--gold-border),transparent);z-index:0}
+.step{text-align:center;padding:0 .9rem;position:relative;z-index:1}
+.step-circle{width:52px;height:52px;border:1px solid var(--gold-border);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.3rem;background:var(--navy);font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:300;color:var(--gold)}
+.step h4{font-size:12px;font-weight:600;margin-bottom:.4rem;color:var(--white)}
+.step p{font-size:11px;color:var(--white3);line-height:1.65}
+.step-time{font-size:9px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--gold);margin-top:.65rem}
+
+/* ── PRICING ── */
+.pricing{background:var(--night)}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3.25rem;align-items:start}
+.price-card{border:1px solid rgba(239,237,230,0.06);border-radius:var(--radius);padding:2.1rem;background:var(--navy2)}
+.price-card.featured{border-color:var(--gold-border);background:linear-gradient(135deg,var(--navy2),rgba(8,8,28,0.9));position:relative}
+.featured-badge{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--night);font-size:8px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;padding:4px 13px;border-radius:0 0 7px 7px}
+.price-tier{font-size:9px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--white3);margin-bottom:.8rem}
+.price-card.featured .price-tier{color:var(--gold)}
+.price-amount{font-family:'Cormorant Garamond',serif;font-size:3.2rem;font-weight:300;color:var(--white);line-height:1;margin-bottom:.2rem}
+.price-card.featured .price-amount{color:var(--gold)}
+.price-cadence{font-size:11px;color:var(--white3);margin-bottom:1.3rem}
+.price-list{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:2rem}
+.price-list li{font-size:11px;color:var(--white2);display:flex;align-items:flex-start;gap:8px;line-height:1.5}
+.price-list li::before{content:'—';color:var(--gold);flex-shrink:0;font-size:10px;margin-top:1px}
+.price-cta{display:block;text-align:center;padding:11px;border-radius:7px;font-size:10px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;text-decoration:none;transition:all .2s}
+.cta-ghost{border:1px solid var(--gold-border);color:var(--gold)}
+.cta-ghost:hover{background:var(--gold-dim)}
+.cta-solid{background:var(--gold);color:var(--night)}
+.cta-solid:hover{background:var(--gold2)}
+
+/* ── TESTIMONIALS ── */
+.testimonials{background:var(--navy)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3.25rem}
+.testi{border:1px solid rgba(239,237,230,0.045);border-radius:var(--radius);padding:1.8rem;background:var(--white4)}
+.testi-stars{color:var(--gold);font-size:11px;letter-spacing:3px;margin-bottom:1rem}
+.testi-quote{font-family:'Cormorant Garamond',serif;font-size:.97rem;font-weight:300;line-height:1.78;color:var(--white2);margin-bottom:1.3rem;font-style:italic}
+.testi-line{height:1px;background:rgba(201,165,92,0.1);margin-bottom:1rem}
+.testi-name{font-size:11px;font-weight:600;color:var(--white)}
+.testi-role{font-size:10px;color:var(--white3);margin-top:2px}
+
+/* ── CONTACT ── */
+.cta-section{background:var(--night);padding:5.5rem 2rem}
+.cta-inner{max-width:720px;margin:0 auto;text-align:center;border:1px solid var(--gold-border);border-radius:16px;padding:3.25rem;background:linear-gradient(135deg,var(--navy2),var(--navy));position:relative;overflow:hidden}
+.cta-inner::before{content:'';position:absolute;top:-70px;left:50%;transform:translateX(-50%);width:360px;height:240px;background:radial-gradient(ellipse,rgba(201,165,92,0.055) 0%,transparent 68%);pointer-events:none}
+.cta-inner h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,3.2vw,2.6rem);font-weight:300;color:var(--white);line-height:1.2;margin-bottom:.85rem}
+.cta-inner h2 em{font-style:italic;color:var(--gold)}
+.cta-inner>p{font-size:13px;color:var(--white2);margin-bottom:2rem;line-height:1.75}
+.cta-form{display:flex;flex-direction:column;gap:10px;max-width:440px;margin:0 auto}
+.cta-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cta-form input,.cta-form select,.cta-form textarea{width:100%;padding:11px 14px;background:rgba(239,237,230,0.038);border:1px solid rgba(239,237,230,0.085);border-radius:8px;font-family:'Syne',sans-serif;font-size:12px;color:var(--white);outline:none;transition:border .2s}
+.cta-form input::placeholder,.cta-form textarea::placeholder{color:var(--white3)}
+.cta-form input:focus,.cta-form select:focus,.cta-form textarea:focus{border-color:var(--gold-border)}
+.cta-form select option{background:var(--navy);color:var(--white)}
+.cta-form textarea{min-height:76px;resize:none}
+.cta-submit{padding:13px;background:var(--gold);color:var(--night);border:none;border-radius:8px;font-family:'Syne',sans-serif;font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;transition:all .2s;margin-top:3px}
+.cta-submit:hover{background:var(--gold2)}
+.cta-submit:disabled{opacity:.55;cursor:not-allowed}
+.cta-note{font-size:10px;color:var(--white3);margin-top:.45rem;letter-spacing:.04em}
+.success-state{display:none;text-align:center;padding:2rem 0}
+.success-state h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;color:var(--gold);margin-bottom:.5rem}
+.success-state p{font-size:13px;color:var(--white2)}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);border-top:1px solid rgba(201,165,92,0.07);padding:2.5rem 2rem}
+.footer-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:300;color:var(--white);letter-spacing:.07em}
+.footer-logo span{color:var(--gold)}
+.footer-text{font-size:10px;color:var(--white3)}
+.footer-links{display:flex;gap:2rem}
+.footer-links a{font-size:10px;color:var(--white3);text-decoration:none;letter-spacing:.11em;text-transform:uppercase;transition:color .2s}
+.footer-links a:hover{color:var(--gold)}
+
+/* ── ANIMATIONS ── */
+.fade-up{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:900px){
+  .services-grid,.pricing-grid,.testi-grid,.problem-grid{grid-template-columns:1fr}
+  .process-steps{grid-template-columns:repeat(2,1fr)}
+  .process-steps::before{display:none}
+  .nav-links{display:none}
+  .cta-row{grid-template-columns:1fr}
+  .footer-inner{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo">Noctics<span>.</span>Studio</a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">Get Free Preview</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">AI Websites &amp; Chatbots — Live in 5 Days</div>
+    <h1>Your business works.<br><em>Your website should too.</em></h1>
+    <p class="hero-sub">Noctics Studio builds premium AI-powered websites and 24/7 chatbots for serious businesses across India and globally. One investment. Permanent results. See your preview before you pay a single rupee.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-gold">Get Your Free Preview</a>
+      <a href="#pricing" class="btn-outline">See Pricing</a>
+    </div>
+    <div class="hero-proof">
+      <div class="proof-item"><div class="proof-num">5</div><div class="proof-label">Days to launch</div></div>
+      <div class="proof-item"><div class="proof-num">24/7</div><div class="proof-label">Chatbot uptime</div></div>
+      <div class="proof-item"><div class="proof-num">$0</div><div class="proof-label">Missed enquiries</div></div>
+      <div class="proof-item"><div class="proof-num">All</div><div class="proof-label">Industries served</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="problem" id="problem">
+  <div class="container">
+    <p class="section-tag fade-up">The problem</p>
+    <h2 class="section-title fade-up">What your business loses<br><em>every night it goes dark</em></h2>
+    <div class="problem-grid">
+      <div class="problem-card fade-up"><div class="problem-num">01</div><h3>A prospect searches at 10pm</h3><p>They find your business. They have a question. No one is there. They move to the next result — your competitor — who answers instantly.</p></div>
+      <div class="problem-card fade-up"><div class="problem-num">02</div><h3>Your website was built in 2019</h3><p>It loads slowly, breaks on mobile, and has no clear call to action. First impressions cost you clients before you even know it.</p></div>
+      <div class="problem-card fade-up"><div class="problem-num">03</div><h3>You pay for leads you cannot capture</h3><p>Every rupee spent on ads, JustDial, or referrals is half-wasted when your digital front door is broken or locked.</p></div>
+      <div class="problem-card fade-up"><div class="problem-num">04</div><h3>Your competitors are not standing still</h3><p>While you read this, a competitor is getting their site and chatbot built. The window to own your niche digitally is open — not forever.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <p class="section-tag fade-up">What we build</p>
+    <h2 class="section-title fade-up">Everything your business needs<br><em>to convert online</em></h2>
+    <p class="section-sub fade-up">From a dental clinic in Mumbai to a logistics firm in Dubai — we build digital infrastructure that generates revenue while you sleep.</p>
+    <div class="services-grid">
+      <div class="svc fade-up"><div class="svc-icon">⬡</div><h3>AI-Powered Website</h3><p>Premium, mobile-first website with conversion-optimised copy, SEO foundation, and design built for your specific industry and client profile.</p><span class="svc-tag">Delivered in 5 days</span></div>
+      <div class="svc fade-up"><div class="svc-icon">◈</div><h3>24/7 AI Chatbot</h3><p>Captures leads, books appointments, answers FAQs, handles objections, and routes hot prospects to your inbox — at 2am on a Sunday.</p><span class="svc-tag">Live from day one</span></div>
+      <div class="svc fade-up"><div class="svc-icon">◎</div><h3>SEO Foundation</h3><p>Every site ships with optimised metadata, structured headings, local SEO setup, and page speed tuning so you rank for the right searches.</p><span class="svc-tag">Built in by default</span></div>
+      <div class="svc fade-up"><div class="svc-icon">⬙</div><h3>Lead Generation Flows</h3><p>Custom chatbot flows for your niche — qualifying leads, capturing contact details, routing the right prospects instantly.</p><span class="svc-tag">Industry-specific</span></div>
+      <div class="svc fade-up"><div class="svc-icon">◉</div><h3>Monthly Management</h3><p>We maintain, update and optimise your site and chatbot every month. Your digital presence stays sharp while you focus on your work.</p><span class="svc-tag">$300 / month</span></div>
+      <div class="svc fade-up"><div class="svc-icon">✦</div><h3>Free Preview First</h3><p>Before you pay anything, we build and send you a live, clickable preview. See it. Love it. Then decide. No risk, no commitment.</p><span class="svc-tag">Zero commitment</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <p class="section-tag fade-up">How it works</p>
+    <h2 class="section-title fade-up">From brief to <em>live in five days</em></h2>
+    <p class="section-sub fade-up">No endless back-and-forth. No technical jargon. No waiting three months for an agency.</p>
+    <div class="process-steps">
+      <div class="step fade-up"><div class="step-circle">1</div><h4>You fill a brief</h4><p>Five minutes. Tell us your business, services, and goals. That is all we need.</p><div class="step-time">5 minutes</div></div>
+      <div class="step fade-up"><div class="step-circle">2</div><h4>We build your preview</h4><p>Within 24 hours we send a live, clickable preview. No cost, no obligation.</p><div class="step-time">24 hours</div></div>
+      <div class="step fade-up"><div class="step-circle">3</div><h4>You approve and pay 50%</h4><p>Love the preview? Confirm and pay 50% deposit. We build the full site and chatbot.</p><div class="step-time">Your call</div></div>
+      <div class="step fade-up"><div class="step-circle">4</div><h4>You go live</h4><p>Site and chatbot launch in 5 days. Pay the balance. Enquiries start automatically.</p><div class="step-time">Day 5</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="container">
+    <p class="section-tag fade-up">Transparent pricing</p>
+    <h2 class="section-title fade-up">One investment.<br><em>Permanent infrastructure.</em></h2>
+    <p class="section-sub fade-up">No hidden fees. No subscriptions you did not ask for. A clean digital presence that pays for itself.</p>
+    <div class="pricing-grid">
+      <div class="price-card fade-up">
+        <div class="price-tier">Starter</div>
+        <div class="price-amount">$500</div>
+        <div class="price-cadence">one-time payment</div>
+        <ul class="price-list"><li>3-page professional website</li><li>Mobile-first responsive design</li><li>SEO metadata setup</li><li>Contact form integration</li><li>Delivered in 3 business days</li></ul>
+        <a href="#contact" class="price-cta cta-ghost">Get free preview</a>
+      </div>
+      <div class="price-card featured fade-up">
+        <div class="featured-badge">Most Popular</div>
+        <div class="price-tier">Complete Package</div>
+        <div class="price-amount">$1,000</div>
+        <div class="price-cadence">one-time payment</div>
+        <ul class="price-list"><li>5-page premium website</li><li>24/7 AI chatbot — fully configured</li><li>Lead capture &amp; booking flows</li><li>SEO foundation included</li><li>30 days post-launch support</li><li>Delivered in 5 business days</li></ul>
+        <a href="#contact" class="price-cta cta-solid">Get free preview</a>
+      </div>
+      <div class="price-card fade-up">
+        <div class="price-tier">Monthly Retainer</div>
+        <div class="price-amount">$300</div>
+        <div class="price-cadence">per month</div>
+        <ul class="price-list"><li>Monthly site updates</li><li>Chatbot flow optimisation</li><li>Performance reporting</li><li>Priority support</li><li>One new page or feature monthly</li></ul>
+        <a href="#contact" class="price-cta cta-ghost">Get started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <p class="section-tag fade-up">Results</p>
+    <h2 class="section-title fade-up">Businesses that <em>made the move</em></h2>
+    <div class="testi-grid">
+      <div class="testi fade-up"><div class="testi-stars">★★★★★</div><p class="testi-quote">"We were getting three enquiries a week through our old site. After Noctics built ours with the chatbot, we receive twelve to fifteen qualified leads weekly. The chatbot books consultations even when the clinic is closed."</p><div class="testi-line"></div><div class="testi-name">Dr. Rajesh Sharma</div><div class="testi-role">Smile Care Dental, Mumbai</div></div>
+      <div class="testi fade-up"><div class="testi-stars">★★★★★</div><p class="testi-quote">"I was sceptical about the five-day promise. They delivered in four. The site looks more premium than anything I had seen from agencies charging three times the price. The chatbot alone paid for the entire project."</p><div class="testi-line"></div><div class="testi-name">Priya Kapoor</div><div class="testi-role">Director, Kapoor Logistics, Pune</div></div>
+      <div class="testi fade-up"><div class="testi-stars">★★★★★</div><p class="testi-quote">"Our manufacturing firm had no web presence for eleven years. Within a week we had a site, a chatbot handling international buyer enquiries, and our first overseas lead came through on day two."</p><div class="testi-line"></div><div class="testi-name">Anand Mehta</div><div class="testi-role">MD, Mehta Precision Parts, Surat</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-section" id="contact">
+  <div class="container">
+    <div class="cta-inner">
+      <p class="section-tag" style="justify-content:center;display:flex;margin-bottom:.85rem">Get started</p>
+      <h2>Get your free preview<br><em>within 24 hours</em></h2>
+      <p>Fill in 60 seconds. We build and send your live site preview within one business day. No payment until you love what you see.</p>
+      <div class="cta-form" id="cta-form">
+        <div class="cta-row">
+          <input type="text" id="f-name" name="name" placeholder="Your name" required>
+          <input type="text" id="f-biz" name="business" placeholder="Business name" required>
+        </div>
+        <div class="cta-row">
+          <input type="email" id="f-email" name="email" placeholder="Email address" required>
+          <input type="tel" id="f-phone" name="phone" placeholder="Phone / WhatsApp">
+        </div>
+        <div class="cta-row">
+          <select id="f-industry" name="industry" required>
+            <option value="">Select your industry</option>
+            <option>Dental / Medical Clinic</option>
+            <option>Gym / Fitness Studio</option>
+            <option>Law Firm</option>
+            <option>Accounting / Finance</option>
+            <option>Real Estate Agency</option>
+            <option>Manufacturing</option>
+            <option>Logistics / Freight</option>
+            <option>Restaurant / Hospitality</option>
+            <option>IT / Software Services</option>
+            <option>Consulting</option>
+            <option>Education / Coaching</option>
+            <option>Beauty / Aesthetics</option>
+            <option>Wedding / Events</option>
+            <option>Other</option>
+          </select>
+          <select id="f-package" name="package">
+            <option>Website + Chatbot — $1,000</option>
+            <option>Website only — $500</option>
+            <option>Monthly retainer — $300/mo</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <textarea id="f-desc" name="message" placeholder="Tell us about your business and what you want to achieve..."></textarea>
+        <button class="cta-submit" id="submit-btn" type="button" onclick="submitForm()">Send brief — get preview in 24 hours</button>
+        <p class="cta-note">No payment required. No commitment. We build the preview first.</p>
+      </div>
+      <div class="success-state" id="success-state">
+        <h3>Brief received.</h3>
+        <p>Your live preview will be ready within one business day.<br>We will send the link directly to your email.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Noctics<span>.</span>Studio</div>
+    <p class="footer-text">AI websites &amp; chatbots for serious businesses — India &amp; globally<br>© 2025 Noctics Studio. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.07, rootMargin: '0px 0px -36px 0px' });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+async function submitForm() {
+  const name = document.getElementById('f-name').value.trim();
+  const biz  = document.getElementById('f-biz').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const industry = document.getElementById('f-industry').value;
+  if (!name || !biz || !email || !industry) {
+    alert('Please fill in your name, business name, email and industry.');
+    return;
+  }
+  const btn = document.getElementById('submit-btn');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  try {
+    const res = await fetch('https://formspree.io/f/mqejlppz', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        name, business: biz, email,
+        phone:    document.getElementById('f-phone').value,
+        industry,
+        package:  document.getElementById('f-package').value,
+        message:  document.getElementById('f-desc').value
+      })
+    });
+    if (res.ok) {
+      document.getElementById('cta-form').style.display = 'none';
+      document.getElementById('success-state').style.display = 'block';
+    } else {
+      btn.disabled = false;
+      btn.textContent = 'Send brief — get preview in 24 hours';
+      alert('Something went wrong. Please try again.');
+    }
+  } catch(e) {
+    btn.disabled = false;
+    btn.textContent = 'Send brief — get preview in 24 hours';
+    alert('Connection error. Please try again.');
+  }
+}
+</script>
+</body>
+</html>
